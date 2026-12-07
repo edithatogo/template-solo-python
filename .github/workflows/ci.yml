@@ -5,4 +5,4 @@ permissions:
   id-token: write
 jobs:
   ci:
-    uses: edithatogo/repository-standards/.github/workflows/python-ci.yml@d4103c813707fc3346d18bf2206d44c593904a1b # main
+    uses: edithatogo/repository-standards/.github/workflows/python-ci.yml@2806127b19b0f0d50a457586a553cf1b18c72351 # main
